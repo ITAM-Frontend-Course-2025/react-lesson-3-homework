@@ -1,0 +1,31 @@
+.counter {
+    border: 2px solid #646cff;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin: 1rem 0;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.value {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 5px 0;
+    color: var(--color-text);
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.button {
+    min-width: 5rem;
+    transition: all 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
